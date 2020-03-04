@@ -28,7 +28,7 @@ Note that we haven't deploy the frontend-external service. (which is an "evil" s
 
 And we expose the frontend service by the API Gateway.
 
-![Screen Shot 2020-03-03 at 10.27.10 PM](img/Screen%20Shot%202020-03-03%20at%2010.27.10%20PM-3292591.png)
+![Screen Shot 2020-03-03 at 10.27.10 PM](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/Screen%20Shot%202020-03-03%20at%2010.27.10%20PM-3292591.png)
 
 ![Screen Shot 2020-03-03 at 10.27.22 PM](img/Screen%20Shot%202020-03-03%20at%2010.27.22%20PM.png)
 
