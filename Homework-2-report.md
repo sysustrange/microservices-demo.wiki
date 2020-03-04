@@ -282,7 +282,7 @@ we can see that the auth block the request without username and password
 
 With Istio running in the system, exposing the internal services could be easy. Istio has service called `Gateway` and `Virtual Service` can help administrators to expose the internal services. Take the `adservice` as an example, rather than having its original service deploy configuration. An `adservice` virtual service configuration is also needed. Such a configuration is like below:
 
-![](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/2-1.png)
+![ima](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/2-1.png)
 
 Apply this configuration will let the k8s consume this:
 
@@ -300,7 +300,7 @@ The `-H` option modify what's inside the request. With the host field set to `ad
 
 Luckily, you will see this below, means that the request is successfully reached to the adservice but just adservice has no idea about how to handle your `curl`:
 
- ![](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/2-1.png)
+ ![imb](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/2-1.png)
 
 For other services, we will just present the proof of work but will skip the exact process we have gone through. All the configures are stored in the GitHub already.
 
