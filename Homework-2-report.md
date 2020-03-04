@@ -30,7 +30,7 @@ And we expose the frontend service by the API Gateway.
 
 ![Screen Shot 2020-03-03 at 10.27.10 PM](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/Screen%20Shot%202020-03-03%20at%2010.27.10%20PM-3292591.png)
 
-![Screen Shot 2020-03-03 at 10.27.22 PM](img/Screen%20Shot%202020-03-03%20at%2010.27.22%20PM.png)
+![Screen Shot 2020-03-03 at 10.27.22 PM](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/Screen%20Shot%202020-03-03%20at%2010.27.22%20PM.png)
 
 
 ## Authentication
@@ -49,7 +49,7 @@ Our docker image is in here.
 https://hub.docker.com/r/tiancanyu/ambassador-auth-service
 ```
 
-![Screen Shot 2020-03-03 at 9.54.50 PM](img/Screen%20Shot%202020-03-03%20at%209.54.50%20PM.png)
+![Screen Shot 2020-03-03 at 9.54.50 PM](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/Screen%20Shot%202020-03-03%20at%209.54.50%20PM.png)
 
 
 
@@ -68,7 +68,7 @@ Check for deployment
 kubectl get svc -n ambassador
 ```
 
-![Screen Shot 2020-03-03 at 10.10.01 PM](img/Screen%20Shot%202020-03-03%20at%2010.10.01%20PM.png)
+![Screen Shot 2020-03-03 at 10.10.01 PM](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/Screen%20Shot%202020-03-03%20at%2010.10.01%20PM.png)
 
 
 
@@ -76,7 +76,7 @@ kubectl get svc -n ambassador
 kubectl get pods -n ambassador
 ```
 
-![Screen Shot 2020-03-03 at 10.10.44 PM](img/Screen%20Shot%202020-03-03%20at%2010.10.44%20PM.png)
+![Screen Shot 2020-03-03 at 10.10.44 PM](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/Screen%20Shot%202020-03-03%20at%2010.10.44%20PM.png)
 
 
 Verify the auth, luckily, you won't be able to see our page without auth.
@@ -85,7 +85,7 @@ Verify the auth, luckily, you won't be able to see our page without auth.
 curl -Lkv http://localhost
 ```
 
-![Screen Shot 2020-03-03 at 9.52.01 PM](img/Screen%20Shot%202020-03-03%20at%209.52.01%20PM.png)
+![Screen Shot 2020-03-03 at 9.52.01 PM](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/Screen%20Shot%202020-03-03%20at%209.52.01%20PM.png)
 
 
 
@@ -93,9 +93,9 @@ curl -Lkv http://localhost
 curl -Lkv -u username:password http://localhost
 ```
 
-![Screen Shot 2020-03-03 at 9.52.54 PM](img/Screen%20Shot%202020-03-03%20at%209.52.54%20PM.png)
+![Screen Shot 2020-03-03 at 9.52.54 PM](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/Screen%20Shot%202020-03-03%20at%209.52.54%20PM.png)
 
-![Screen Shot 2020-03-03 at 9.53.09 PM](img/Screen%20Shot%202020-03-03%20at%209.53.09%20PM.png)
+![Screen Shot 2020-03-03 at 9.53.09 PM](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/Screen%20Shot%202020-03-03%20at%209.53.09%20PM.png)
 
 
 
@@ -105,9 +105,9 @@ To see it more clearly.
 curl -Lkv -u username:password http://localhost > ~/Desktop/test.html
 ```
 
-![Screen Shot 2020-03-03 at 9.53.59 PM](img/Screen%20Shot%202020-03-03%20at%209.53.59%20PM.png)
+![Screen Shot 2020-03-03 at 9.53.59 PM](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/Screen%20Shot%202020-03-03%20at%209.53.59%20PM.png)
 
-![Screen Shot 2020-03-03 at 10.13.21 PM](img/Screen%20Shot%202020-03-03%20at%2010.13.21%20PM.png)
+![Screen Shot 2020-03-03 at 10.13.21 PM](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/Screen%20Shot%202020-03-03%20at%2010.13.21%20PM.png)
 
 
 
@@ -119,19 +119,19 @@ open Chrome and enter
 http://localhost
 ```
 
-![Screen Shot 2020-03-03 at 9.57.50 PM](img/Screen%20Shot%202020-03-03%20at%209.57.50%20PM.png)
+![Screen Shot 2020-03-03 at 9.57.50 PM](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/Screen%20Shot%202020-03-03%20at%209.57.50%20PM.png)
 
 
 
 Enter username and password
 
-![Screen Shot 2020-03-03 at 9.58.04 PM](img/Screen%20Shot%202020-03-03%20at%209.58.04%20PM-3291776.png)
+![Screen Shot 2020-03-03 at 9.58.04 PM](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/Screen%20Shot%202020-03-03%20at%209.58.04%20PM-3291776.png)
 
 
 
 See the home page of the web service
 
-![Screen Shot 2020-03-03 at 9.58.12 PM](img/Screen%20Shot%202020-03-03%20at%209.58.12%20PM.png)
+![Screen Shot 2020-03-03 at 9.58.12 PM](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/Screen%20Shot%202020-03-03%20at%209.58.12%20PM.png)
 
 ## Benchmark Test
 
@@ -150,7 +150,7 @@ kubectl delete -f extenal-filter.yaml
 kubectl delete -f user-auth.yaml 
 ```
 
-![Screen Shot 2020-03-03 at 10.32.53 PM](img/Screen%20Shot%202020-03-03%20at%2010.32.53%20PM.png)
+![Screen Shot 2020-03-03 at 10.32.53 PM](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/Screen%20Shot%202020-03-03%20at%2010.32.53%20PM.png)
 
 We decomment the following lines in microservices-demo/microservices-demo/kubernetes-manifests/frontend.yaml as following. As we said, this will deploy a loadBalancer called `frontend-external`, which will expose the frontend service.
 
@@ -190,7 +190,7 @@ Then wait for 1 - 3 minutes. Now, can see the frontend-extenal service start and
 kubectl get svc -n ambassador
 ```
 
-![Screen Shot 2020-03-03 at 11.23.39 PM](img/Screen%20Shot%202020-03-03%20at%2011.23.39%20PM.png)
+![Screen Shot 2020-03-03 at 11.23.39 PM](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/Screen%20Shot%202020-03-03%20at%2011.23.39%20PM.png)
 
 
 
@@ -201,11 +201,11 @@ export FRONTEND_ADDR=localhost
 bash loadgen.sh
 ```
 
-![Screen Shot 2020-03-03 at 11.11.22 PM](img/Screen%20Shot%202020-03-03%20at%2011.11.22%20PM.png)
+![Screen Shot 2020-03-03 at 11.11.22 PM](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/Screen%20Shot%202020-03-03%20at%2011.11.22%20PM.png)
 
-![Screen Shot 2020-03-03 at 11.13.14 PM](img/Screen%20Shot%202020-03-03%20at%2011.13.14%20PM.png)
+![Screen Shot 2020-03-03 at 11.13.14 PM](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/Screen%20Shot%202020-03-03%20at%2011.13.14%20PM.png)
 
-![Screen Shot 2020-03-03 at 11.16.17 PM](img/Screen%20Shot%202020-03-03%20at%2011.16.17%20PM.png)
+![Screen Shot 2020-03-03 at 11.16.17 PM](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/Screen%20Shot%202020-03-03%20at%2011.16.17%20PM.png)
 
 We can see that it always success.
 
@@ -274,7 +274,7 @@ bash loadgen.sh
 
 we can see that the auth block the request without username and password
 
-![Screen Shot 2020-03-03 at 10.19.06 PM](img/Screen%20Shot%202020-03-03%20at%2010.19.06%20PM.png)
+![Screen Shot 2020-03-03 at 10.19.06 PM](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/Screen%20Shot%202020-03-03%20at%2010.19.06%20PM.png)
 
 
 
@@ -282,7 +282,7 @@ we can see that the auth block the request without username and password
 
 With Istio running in the system, exposing the internal services could be easy. Istio has service called `Gateway` and `Virtual Service` can help administrators to expose the internal services. Take the `adservice` as an example, rather than having its original service deploy configuration. An `adservice` virtual service configuration is also needed. Such a configuration is like below:
 
-![](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/2-1.png)
+![](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/2-1.png)
 
 Apply this configuration will let the k8s consume this:
 
@@ -300,8 +300,7 @@ The `-H` option modify what's inside the request. With the host field set to `ad
 
 Luckily, you will see this below, means that the request is successfully reached to the adservice but just adservice has no idea about how to handle your `curl`:
 
- ![](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/2-1.png)
+ ![](https://raw.githubusercontent.com/sysustrange/microservices-demo/master/https://raw.githubusercontent.com/sysustrange/microservices-demo/master/img/2-1.png)
 
 For other services, we will just present the proof of work but will skip the exact process we have gone through. All the configures are stored in the GitHub already.
-
 
